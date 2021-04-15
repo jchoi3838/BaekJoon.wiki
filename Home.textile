@@ -1,0 +1,9 @@
+Welcome to the BaekJoon wiki!
+I will be implementing problems from BaekJoon once a day😁
+Please comment if you see anything that can be improved😊😊
+Thank you!!😄😄
+
+안녕하세요😁😁
+오늘부터 백준 단계별 문제 풀기를 하루에 하나씩 풀어가겠습니다😁
+개선할것들이 보인다면 언제든 코멘트 달아주세요!!😊😊
+감사합니다!!😄😄
